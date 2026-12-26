@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Sign in | 2xstudy</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="decoration.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html"
+        ><img src="logo.png" alt="2xstudy home" width="114" height="56"
+      /></a>
+    </header>
+
+    <main class="auth">
+      <form class="auth-card">
+        <fieldset>
+          <legend>Sign in</legend>
+
+          <div class="field">
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder=" "
+              required
+            />
+            <label for="email">Email address</label>
+          </div>
+
+          <div class="field">
+            <input
+              id="pass"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder=" "
+              required
+            />
+            <label for="pass">Password</label>
+          </div>
+
+          <button type="button" class="btn">Sign in</button>
+        </fieldset>
+
+        <p>New to 2xstudy? <a href="sign-up.html">Create an account</a></p>
+        <p><a class="muted" href="index.html">Continue without login</a></p>
+      </form>
+    </main>
+  </body>
+</html>
